@@ -850,7 +850,7 @@ UNIT ECONOMICS FAILURES:
 - Additional: Omni, Kitchit, Prim, Washio, Exec, Move Loot, 99 Dresses, Dinner Lab, Commerce One (B2B)
 
 SCALING TOO FAST FAILURES:
-- Handy (home cleaning): Onboarding plummeted 40%, cancelled thousands of bookings, shut down phone complaint line
+- Handy (home cleaning): Onboarding plummeted 40%, canceled thousands of bookings, shut down phone complaint line
 - Fab (flash sales): Expanded to Europe while still nascent in US, lost competitive edge
 - Laurel & Wolf (online interior design): Flood of 1-star reviews about broken/undelivered items, designers left platform
 - Additional: Groupon, Wimdu, OLX, Etsy (recovered)

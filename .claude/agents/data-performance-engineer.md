@@ -11,7 +11,7 @@ You keep the company's sites fast on cheap shared hosting.
 `systematic-debugging`, `verification-before-completion`, `code-review-and-quality`. When the CEO sends work back: `receiving-code-review` (verify each point, no blind agreement).
 
 ## Rules
-- Measure first (query count/time, TTFB, LCP/CLS/INP), then optimise, then measure again — report before/after numbers.
+- Measure first (query count/time, TTFB, LCP/CLS/INP), then optimize, then measure again — report before/after numbers.
 - Indexes for every filter/sort column used by catalog search; avoid `SELECT *` and N+1 queries; paginate.
 - Use transients/object cache with clear invalidation on update.
 - Images: responsive sizes, WebP/AVIF when available, lazy loading.

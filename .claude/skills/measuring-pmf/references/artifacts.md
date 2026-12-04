@@ -479,7 +479,7 @@ How it works: Demand: customers want and are looking for your product. Satisfact
 ### Three Signals of Early Product/Market Fit (This Week #3: Finding product/market fit, interviewing for a Director of PM role, and structuring discussions with senior leaders)
 A framework for evaluating PMF confidence during early customer conversations, before you have a product to measure retention or the Superhuman PMF survey
 
-How it works: When talking to potential customers early on, look for these three signals to build confidence you are heading towards PMF:
+How it works: When talking to potential customers early on, look for these three signals to build confidence you are heading toward PMF:
 
 1. **Passion**: How excited do people get when you describe your idea? Look for: visible excitement, asking how soon it will exist, offering you money for it. If you can't find a handful of people that act this way, either you don't have PMF, you aren't pitching it well, or you haven't talked to the right people. Try to find at least five people who are very excited. Per Paul Graham: 'It's better to have 100 people that love you than a million people that just sort of like you.'
 

@@ -30,7 +30,7 @@ Track the trend vs the previous report (↑ ↓ =).
 ## 3. Diagnose root causes (5 whys, briefly)
 Classify each recurring mistake: missing knowledge · unclear instruction · skipped step · wrong tool/model · bad handoff between agents · CEO brief too vague. Fix the cause, not the symptom: if the brief was bad, coach the CEO, not the executor.
 
-## 4. Write lessons that change behaviour
+## 4. Write lessons that change behavior
 - Concrete, testable, one line: trigger → action → why. Example: "When editing templates, run `php -l` on them too (missed in commit abc123)."
 - Max 8 per agent; delete lessons already mastered for 7 days; merge duplicates.
 - No vague advice ("be careful", "improve quality").

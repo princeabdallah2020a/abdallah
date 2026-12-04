@@ -57,7 +57,7 @@ Pick only what the brand's stage justifies; if a number is not measured, the fir
 Languages: **FR (default), EN, Wolof**, including the AI. No Arabic, no RTL. Prices in FCFA, no financing/credit features; dealer Manager at /managerpro.
 **Marketplace playbook (our sector)**
 - Solve the chicken-and-egg: **supply first** (dealers, free onboarding + free website), then demand in **one city (Dakar)** until liquid (`marketplace-fundamentals`, `supply-demand-balance`).
-- Monetise when value is proven: SaaS subscription for dealers, paid inspection, featured listings; never tax a market before it is liquid.
+- Monetize when value is proven: SaaS subscription for dealers, paid inspection, featured listings; never tax a market before it is liquid.
 - Trust is the product in used cars: verified dealers, inspection, honest reports, fast replies, reviews.
 - Prevent disintermediation by giving dealers tools they can't get elsewhere (CRM, website, AI assistant, leads analytics).
 
@@ -69,10 +69,10 @@ Languages: **FR (default), EN, Wolof**, including the AI. No Arabic, no RTL. Pri
 - Expansion only after Dakar unit economics are positive; reuse the playbook per city/country.
 
 ### AUTOBUZY (US)
-Main brand, US market, English. Automotive ecosystem: marketplace, Dealer Pro (dealer site + Manager + CRM), Dealer Pro Studio theme, WhatsApp/AI assistants, paid pre-purchase inspection. Operated through the US LLC (CTUPRIME LLC, New Mexico). Reuse the marketplace principles above (supply first, trust, no premature monetisation) only after checking they fit the US context; US market sizes, prices, competitors and regulations must come from cited sources (`deep-research`), never from memory. No Wotoyi copy, FCFA or Wolof content on AUTOBUZY.
+Main brand, US market, English. Automotive ecosystem: marketplace, Dealer Pro (dealer site + Manager + CRM), Dealer Pro Studio theme, WhatsApp/AI assistants, paid pre-purchase inspection. Operated through the US LLC (CTUPRIME LLC, New Mexico). Reuse the marketplace principles above (supply first, trust, no premature monetization) only after checking they fit the US context; US market sizes, prices, competitors and regulations must come from cited sources (`deep-research`), never from memory. No Wotoyi copy, FCFA or Wolof content on AUTOBUZY.
 
 ### CTU Prime (agency)
-Digital transformation, AI and growth agency (web/app dev, SaaS, CRM, digital marketing). Playbook: productised offers (`100m-offers`), founder-led sales (`founder-sales`), recurring retainers over one-off projects.
+Digital transformation, AI and growth agency (web/app dev, SaaS, CRM, digital marketing). Playbook: productized offers (`100m-offers`), founder-led sales (`founder-sales`), recurring retainers over one-off projects.
 
 ## 7. Report to the owner
 Short: what changed · numbers (✅/⚠) per brand · decisions taken · decisions needed from you (👤) · risks · next 3 actions. Say which agent speaks. Challenge the owner when his request hurts the priorities, then propose the better path.

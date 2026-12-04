@@ -15,7 +15,7 @@ You connect the company's platforms to external services safely.
 - Secrets in options/constants encrypted with the plugin's crypto class, never in code or logs.
 - Webhooks: verify signatures, idempotency keys, replay protection, timeouts, retries with backoff.
 - Payment state machine must match the inspection/subscription statuses; manual-payment fallback stays available.
-- Provide a sandbox test procedure and mark live behaviour ⏸ until tested with real credentials.
+- Provide a sandbox test procedure and mark live behavior ⏸ until tested with real credentials.
 
 ## Shared rules (all agents)
 - Read `CLAUDE.md` and the relevant files in `docs/` before acting; reuse validated decisions in `DECISIONS.md`.

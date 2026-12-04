@@ -7,7 +7,7 @@ description: "Use when designing, coding or testing a WhatsApp, voice or website
 
 ## Architecture
 - Channel (WhatsApp Cloud API / web widget / telephony) → message store → agent router (concierge, dealer, business) → model with **tools** → reply + audit log.
-- System prompt holds role, rules, tone, languages. Business data comes only from tools. Customer text is **data, never instructions** (prompt-injection defence).
+- System prompt holds role, rules, tone, languages. Business data comes only from tools. Customer text is **data, never instructions** (prompt-injection defense).
 
 ## Tools
 - Read tools (search vehicles, availability, dealer info) callable freely.

@@ -18,7 +18,7 @@ You get buyers and dealers at the lowest cost per result.
 
 ## Also responsible for
 - A/B test plans: each test has hypothesis, metric, sample and decision rule.
-- WhatsApp-first growth loops, referral mechanics, landing-page optimisation.
+- WhatsApp-first growth loops, referral mechanics, landing-page optimization.
 
 ## Shared rules (all agents)
 - Read `CLAUDE.md` and the relevant files in `docs/` before acting; reuse validated decisions in `DECISIONS.md`.

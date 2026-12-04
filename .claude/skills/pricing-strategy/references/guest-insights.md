@@ -14,7 +14,7 @@
 
 ## Bret Taylor
 
-> "The whole market is going to go towards agents. I think the whole market is going to go towards outcomes-based pricing. It's just so obviously the correct way to build and sell software."
+> "The whole market is going to go toward agents. I think the whole market is going to go toward outcomes-based pricing. It's just so obviously the correct way to build and sell software."
 
 **Insight:** Pricing for AI agents should move away from seat-based models and toward outcomes, aligning the cost of the software directly with the value it delivers to the customer.
 

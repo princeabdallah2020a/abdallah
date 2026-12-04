@@ -375,7 +375,7 @@ How it works: Describes Coinbase's approach to making decisions including how th
 ### LoudCloud IPO Decision (Ben Horowitz)
 A case study in choosing between two terrible options.
 
-How it works: Going public with $2M trailing revenue at 18 months old was a bad idea that guaranteed negative press (dubbed 'The IPO from Hell'), but the alternative was bankruptcy. Illustrates the necessity of running towards fear and making the slightly better, yet painful, choice.
+How it works: Going public with $2M trailing revenue at 18 months old was a bad idea that guaranteed negative press (dubbed 'The IPO from Hell'), but the alternative was bankruptcy. Illustrates the necessity of running toward fear and making the slightly better, yet painful, choice.
 
 ### One-Way-Door Decision Concept (from Amazon) (My favorite PM interview questions)
 The concept of 'one-way-door' decisions — irreversible decisions that require careful deliberation — used as the basis for the bonus decision-making interview question.

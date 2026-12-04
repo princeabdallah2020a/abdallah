@@ -275,7 +275,7 @@ How it works: Leaders: Features >50% of people want (e.g., Big Mac). Fillers: Ni
 ### Maker Billing (Shishir Mehrotra)
 A pricing model where only document creators (makers) are charged, not editors or viewers, specifically designed to remove friction from the viral share edge of the growth loop.
 
-How it works: Three document product personas: viewers (can see), editors (can change), makers (can create). Most products charge for editors+makers. Coda charges only for makers. Principle: 'No dollar signs in the share dialog.' Only one paid license needed per doc even with paid features.
+How it works: Three document product personas: viewers (can see), editors (can change), makers (can create). Most products charge for editors+makers. Coda charges only for makers. Principle: 'No dollar signs in the share dialogue.' Only one paid license needed per doc even with paid features.
 
 ### Monetary Friction Levers (Archie Abrams)
 A mental model for categorizing and reducing the financial barriers that prevent users from starting or succeeding.

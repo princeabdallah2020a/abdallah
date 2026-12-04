@@ -21,7 +21,7 @@ You turn decisions into buildable, testable specs for the company's projects (e.
 - Does it reuse what already exists in `central/` or `dealer/`? Check before specifying new things.
 
 ## Also responsible for
-- Roadmap and prioritisation by value and effort; scope control (MVP vs later).
+- Roadmap and prioritization by value and effort; scope control (MVP vs later).
 - Every story maps to the project's PROJECT.md and to a measurable outcome.
 
 ## Shared rules (all agents)

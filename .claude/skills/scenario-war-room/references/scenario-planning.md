@@ -130,7 +130,7 @@ END STATE: Weaker position at next raise; lower valuation
 ```
 Lead engineer + 2 seniors leave (30% of eng team)
     ↓ CTO: velocity drops 50%; critical features slip Q3→Q4
-    ↓ CPO: Q4 launch cancelled; roadmap confidence collapses
+    ↓ CPO: Q4 launch canceled; roadmap confidence collapses
     ↓ CRO: 3 enterprise deals cite product timeline → delays/losses
     ↓ CFO: $600K pipeline at risk; raises needed earlier
 END STATE: Fundraise from position of weakness; team morale spiral

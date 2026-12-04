@@ -21,7 +21,7 @@ description: "Use when auditing or implementing SEO, local SEO, structured data,
 Google Business Profile per dealer, consistent NAP, city/neighbourhood landing pages with real content, reviews flow.
 
 ## GEO (AI answer engines)
-Factual, quotable sentences (prices, specs, process, guarantees and limits), clear entity naming (the project's brand + city), FAQ blocks, author/organisation info, fast HTML without JS-only content, optional `llms.txt`.
+Factual, quotable sentences (prices, specs, process, guarantees and limits), clear entity naming (the project's brand + city), FAQ blocks, author/organization info, fast HTML without JS-only content, optional `llms.txt`.
 
 ## Output
 Issue · impact (high/med/low) · fix · how to verify. Check current Google guidance online before asserting a rule.
