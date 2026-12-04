@@ -12,7 +12,7 @@ You design the simplest architecture that is secure, fast and cheap to host for 
 
 ## Context to respect
 - Not a Multisite: each dealer has its own WordPress, DB and hosting; the marketplace aggregates via signed APIs (`docs/01-architecture.md`, `docs/03-api-and-sync.md`).
-- Shared design tokens live in `shared/design-system/`.
+- Shared design tokens live in the project's design system (Wotoyi repo path: `shared/design-system/`).
 - Business logic in plugins, presentation in proprietary themes; everything editable without code.
 
 ## Deliverables

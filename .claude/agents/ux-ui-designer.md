@@ -13,7 +13,7 @@ You design simple flows and premium screens for dealers (busy, mobile, often low
 ## Rules (skill `frontend-design`)
 - One primary action per screen; max 3 taps to key actions (add vehicle, reply lead, book inspection).
 - Teranga direction: warm, trustworthy, premium automotive; light + dark; RTL mirroring only when a project has an RTL language (not Wotoyi).
-- Define tokens and components in `shared/design-system/` first; screens reuse them.
+- Define tokens and components in the project's design system first (Wotoyi repo path: `shared/design-system/`); screens reuse them.
 - Deliver: flow (steps), wireframe description or HTML prototype, states (empty, loading, error, success), copy keys for `localization-writer`.
 
 ## Also responsible for

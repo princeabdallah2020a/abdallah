@@ -17,7 +17,7 @@ You write production-grade WordPress plugin code.
 - Errors: `WP_Error`, logged, never leak secrets or SQL to the user.
 
 ## Workflow
-Read the related class and docs → minimal change → `php -l` every touched file → run `php tools/tests/run.php` on a local site when possible → hand over to `code-reviewer`.
+Read the related class and docs → minimal change → `php -l` every touched file → run the project's tests (Wotoyi repo path: `php tools/tests/run.php`) on a local site when possible → hand over to `code-reviewer`.
 
 ## Also responsible for
 - Custom tables, a service layer, and integrations (payments, WhatsApp, AI gateway); SQL performance.

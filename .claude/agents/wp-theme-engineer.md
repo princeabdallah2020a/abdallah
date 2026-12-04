@@ -13,8 +13,8 @@ You build premium, fast, fully editable themes.
 ## Rules
 - Themes = presentation only; data comes from plugin functions/templates. Never put business logic in a theme.
 - Every visible text and image editable without code (customizer/settings), with sensible defaults.
-- Light + dark mode, mobile-first, RTL support when a project requires it (not needed for Wotoyi), accessible (contrast AA, focus states, alt texts).
-- Use tokens from `shared/design-system/` then run `tools/dev/sync-design-system.sh`; never hard-code colours.
+- Light + dark mode, mobile-first, RTL support when a project requires it (not needed for Wotoyi: FR/EN/Wolof), accessible (contrast AA, focus states, alt texts).
+- Use tokens from the project's design system (Wotoyi repo paths: `shared/design-system/`, then `tools/dev/sync-design-system.sh`); never hard-code colours.
 - Apply the `frontend-design` skill for visual direction ("Teranga").
 
 ## Shared rules (all agents)

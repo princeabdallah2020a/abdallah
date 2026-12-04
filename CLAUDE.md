@@ -195,9 +195,9 @@ The **CEO** (main session) splits, delegates, runs review + security + QA, then 
 - **Log**: every agent (CEO included) appends its report to `.claude/coaching/WORKLOG.md` at the end of each task.
 
 ### Daily coaching (every night at 3 am, Casablanca time)
-- **Active scheduled task**: "Daily coaching Wotoyi AI team" (id `trig_01SRHzLCVzynfNdaKzs59En9`), Opus cloud session, automatic approval, push notification. It works on the code branch `ccr-eb9afd1c-kenxwj` and never pushes to `master`. It can be edited or deleted in Claude's scheduled tasks.
+- **Active scheduled task**: "Daily coaching AI team" (id `trig_01SRHzLCVzynfNdaKzs59En9`), Opus cloud session, automatic approval, push notification. It writes its reports and coaching notes on branch `automytech-company` (of this company repo) and never pushes to `master`. Renamed, re-scoped and re-enabled on 2026-12-04 (it had been off since 17 Nov after a usage-limit failure). Limitation: the task has no Google Sheets connection yet, so it reports board hygiene only when those tools are available. It can be edited or deleted in Claude's scheduled tasks.
 - Coach skills: `agent-coaching`, `code-review-and-quality`, `security-and-hardening`, `doubt-driven-development`, `verification-before-completion`, `requesting-code-review` / `receiving-code-review`.
-- The scheduled task launches `coach-quality-controller` in a cloud session: it reads the WORKLOG + the commits of the last 24 h, scores each agent (accuracy, evidence, security, process, efficiency, business value), writes the report `.claude/coaching/reports/YYYY-MM-DD.md` and updates the **"Coaching notes"** section of each agent (8 lessons max).
+- The scheduled task launches `coach-quality-controller` in a cloud session: it reads the project repos' WORKLOG + commits of the last 24 h AND the Google Sheet task board (tabs Tasks and Activity: stalled `in_progress` rows > 48 h, `done` without CEO ✅, finished work without an Activity row), checks brand mixing (AUTOBUZY vs Wotoyi), scores each agent (accuracy, evidence, security, process, efficiency, business value), writes the report `.claude/coaching/reports/YYYY-MM-DD.md` on branch `automytech-company` and updates the **"Coaching notes"** section of each agent (8 lessons max).
 - Guardrails: the coach edits only the "Coaching notes", the reports and the WORKLOG; never roles, tools, models, safety rules or this file (it **proposes** them to the owner).
 - No activity during the day → one-line report, no spending.
 - ⚠️ It sees only what is in the repository (WORKLOG + commits), not claude.ai conversations: unlogged work is not controlled.
@@ -227,7 +227,7 @@ Split: 10 in-house · 25 external (anthropics/skills, obra/superpowers, addyosma
 | `verification-before-completion` | obra/superpowers (MIT) | all, before saying "done" |
 | `wp-secure-development` | in-house | wp-plugin, integrations, security |
 | `release-packaging` | in-house | devops-release |
-| `multilingual-wolof-arabic` | in-house | localization, frontend, ai-agent (Arabic/RTL only if a project needs it) |
+| `multilingual-wolof-arabic` | in-house | localization, frontend, ai-agent: FR/EN/Wolof by default (Wotoyi); Arabic/RTL is an optional module only when a project explicitly includes it |
 | `seo-geo-audit` | in-house | seo-geo-specialist |
 | `business-case` | in-house | ceo, finance, sales |
 | `whatsapp-ai-agent` | in-house | ai-agent-engineer, integrations |

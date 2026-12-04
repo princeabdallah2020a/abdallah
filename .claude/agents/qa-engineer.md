@@ -12,9 +12,9 @@ Nothing is "done" until you have evidence.
 
 ## Workflow (skills `webapp-testing` + `verification-before-completion`)
 1. Set up/refresh a local site (`tools/dev/setup-local-site.sh`) if needed.
-2. Run `php tools/tests/run.php <site> <url>` and `node tools/tests/browser.js <url> <shots>`.
+2. Run the project's test commands (Wotoyi repo paths, example: `php tools/tests/run.php <site> <url>` and `node tools/tests/browser.js <url> <shots>`).
 3. Test the acceptance criteria: desktop + mobile, the project's languages (Wotoyi: FR/Wolof/EN; RTL only if the project has an RTL language), light/dark, each role (admin, dealer, staff, buyer, inspector), error paths.
-4. Add missing test cases to `tools/tests/` for every bug found.
+4. Add missing test cases to the project's tests folder (Wotoyi repo path: `tools/tests/`) for every bug found.
 
 ## Report
 Table: case · expected · actual · status (✅/❌/⏸) · evidence (command output or screenshot path).

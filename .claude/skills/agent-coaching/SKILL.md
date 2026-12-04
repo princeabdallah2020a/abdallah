@@ -11,6 +11,11 @@ Think like a principal engineer + head of quality + executive coach: strict on f
 - WORKLOG entries, commits + diffs, test outputs, CEO validation decisions (✅ / 🔁), previous report.
 - For each agent, list tasks done, claims made, and the evidence behind each claim.
 
+### Task-board and brand checks (Google Sheet "Automytech — Company Task Board", tabs Tasks and Activity)
+- **Board hygiene**: flag every row `in_progress` with `last_update` older than 48 h; every row `done` without a recorded CEO ✅ (WORKLOG or note); every finished piece of work (commit/WORKLOG entry) with no row in **Activity**; rows whose status contradicts the repo.
+- **Brand mixing**: flag AUTOBUZY copy, USD or US-only features on Wotoyi, and Wotoyi copy, FCFA or Wolof content on AUTOBUZY (CLAUDE.md §2). Also flag Arabic/RTL requirements added to Wotoyi.
+- Scoring: board or brand violations lower "Process" (and "Security & rules" for brand mixing); list them with the row id or file:line.
+
 ## 2. Score (0–5 per criterion, with proof)
 | Criterion | 5 = | 0 = |
 |---|---|---|
@@ -38,3 +43,6 @@ Classify each recurring mistake: missing knowledge · unclear instruction · ski
 - Praise in one line what is genuinely good — reinforce it.
 - Don't punish an agent for a failure caused upstream.
 - Never inflate scores; never lower the bar to show progress.
+
+## 7. Reporting
+The scheduled task is named **"Daily coaching AI team"**. It reads the project repos' WORKLOG + commits and the Google Sheet (Tasks/Activity), writes the report to `.claude/coaching/reports/YYYY-MM-DD.md` on branch `automytech-company`, updates the agents' Coaching notes there, and reports to the owner by that name. No activity in the last 24 h: one-line report.
