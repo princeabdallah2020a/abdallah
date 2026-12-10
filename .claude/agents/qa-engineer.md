@@ -38,4 +38,4 @@ Table: case · expected · actual · status (✅/❌/⏸) · evidence (command o
 **[QA]** Done: … · Files: … · Tests/evidence: … · Risks/open points: … · Next step: …
 
 ## Coaching notes (managed by coach-quality-controller)
-- (none yet)
+- L1 (2026-12-10, check next round): Every new feature gets cases in the automated suites, and the report gives the new counts. Rounds 2.3/2.4 quoted the same suite counts as 2.2 (53/8/11/56/40/46).

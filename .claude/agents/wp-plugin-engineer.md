@@ -38,4 +38,4 @@ Read the related class and docs → minimal change → `php -l` every touched fi
 **[WP-Plugin]** Done: … · Files: … · Tests/evidence: … · Risks/open points: … · Next step: …
 
 ## Coaching notes (managed by coach-quality-controller)
-- (none yet)
+- L1 (2026-12-10, check next round): Any feature storing personal data (ID cards, passports, licences — SN-15) goes through legal-compliance and security-auditor before build, and is not enabled live before the privacy/CDP work (T-P1-15) is done.
