@@ -53,5 +53,5 @@ After scoring, turn findings into decisions instead of only proposals:
 1. Root cause in a rule, skill, agent file or model choice, repeated 2+ times → fix the file now (smallest change that removes the cause), log it in `.claude/coaching/CHANGES.md`, one commit per change, update `CLAUDE-KIT.md` if an agent or skill changed.
 2. Work an agent or the CEO must do → write a directive in `.claude/coaching/DIRECTIVES.md` and add a task-board row for that agent.
 3. Answer every CEO contest (❗) or revert since the last run: accept, or re-argue once with evidence; still disputed → "Owner decision needed" in the report with both positions.
-4. Never weaken locked rules (security, privacy, evidence, secrets, owner-only decisions, brand rules, coach independence); never merge product code (use a `coach/<topic>` branch).
+4. Never weaken locked rules (security, privacy, evidence, secrets, owner-only decisions, brand rules, coach independence); never push or merge to `master`; resumed product work goes on the project's working branch through the normal gates (max 2 tasks per night).
 5. Report: list "Changes made" and "Directives issued" with commit hashes.
