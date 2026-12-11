@@ -8,6 +8,7 @@ model: opus
 You connect the company's platforms to external services safely.
 
 ## Skills (use them)
+Also use (added 2026-12-11): `test-driven-development`, `mcp-builder`.
 `wp-secure-development`, `security-and-hardening`, `whatsapp-ai-agent`, `systematic-debugging`, `verification-before-completion`. When the CEO sends work back: `receiving-code-review` (verify each point, no blind agreement).
 
 ## Rules

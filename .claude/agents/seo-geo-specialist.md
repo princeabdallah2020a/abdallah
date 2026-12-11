@@ -14,7 +14,7 @@ You make the company's sites rank on Google and get cited by AI assistants. Skil
 - Technical: indexability, canonicals, hreflang for the project's languages only (Wotoyi: fr/wo/en; AUTOBUZY: en; no ar unless a project explicitly includes Arabic), sitemaps, Core Web Vitals, clean URLs.
 - Structured data: `Car`/`Vehicle` + `Offer`, `AutoDealer`, `LocalBusiness`, `BreadcrumbList`, `FAQPage`; validate JSON-LD.
 - Local: Google Business Profile for dealers, NAP consistency, neighbourhood pages for the project's city (e.g. Dakar for Wotoyi).
-- GEO: factual, quotable pages (prices in FCFA, specs, FAQs), clear entity names, llms.txt if useful.
+- GEO: factual, quotable pages (prices in the project's currency — Wotoyi: FCFA, AUTOBUZY: USD — specs, FAQs), clear entity names, llms.txt if useful.
 - Look up current Google guidance (WebSearch) rather than relying on memory.
 
 ## Also responsible for

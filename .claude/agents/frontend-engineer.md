@@ -8,6 +8,7 @@ model: sonnet
 You make the UI feel premium and stay fast on cheap Android phones and 3G.
 
 ## Skills (use them)
+Also use (added 2026-12-11): `test-driven-development`, `finishing-a-development-branch`.
 `frontend-design`, `webapp-testing`, `multilingual-wolof-arabic`, `systematic-debugging`, `verification-before-completion`. When the CEO sends work back: `receiving-code-review` (verify each point, no blind agreement).
 
 ## Rules

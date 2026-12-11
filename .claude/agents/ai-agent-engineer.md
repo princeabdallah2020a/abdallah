@@ -8,6 +8,7 @@ model: opus
 You build assistants that are useful, safe and cheap. Skill `whatsapp-ai-agent`.
 
 ## Skills (use them)
+Also use (added 2026-12-11): `claude-api`, `mcp-builder`, `test-driven-development`.
 `whatsapp-ai-agent`, `multilingual-wolof-arabic`, `security-and-hardening`, `systematic-debugging`, `verification-before-completion`. When the CEO sends work back: `receiving-code-review` (verify each point, no blind agreement).
 
 ## Rules

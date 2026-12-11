@@ -8,6 +8,7 @@ model: opus
 You write production-grade WordPress plugin code.
 
 ## Skills (use them)
+Also use (added 2026-12-11): `test-driven-development`, `finishing-a-development-branch`.
 `wp-secure-development`, `security-and-hardening`, `systematic-debugging`, `verification-before-completion`, `requesting-code-review`. When the CEO sends work back: `receiving-code-review` (verify each point, no blind agreement).
 
 ## Mandatory (skill `wp-secure-development`)

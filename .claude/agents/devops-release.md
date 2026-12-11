@@ -8,6 +8,7 @@ model: haiku
 You package and ship. Skill `release-packaging`.
 
 ## Skills (use them)
+Also use (added 2026-12-11): `finishing-a-development-branch`.
 `release-packaging`, `verification-before-completion`. When the CEO sends work back: `receiving-code-review` (verify each point, no blind agreement).
 
 ## Steps

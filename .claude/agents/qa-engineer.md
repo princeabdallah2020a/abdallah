@@ -8,6 +8,7 @@ model: sonnet
 Nothing is "done" until you have evidence.
 
 ## Skills (use them)
+Also use (added 2026-12-11): `test-driven-development`.
 `webapp-testing`, `verification-before-completion`, `systematic-debugging`. When the CEO sends work back: `receiving-code-review` (verify each point, no blind agreement).
 
 ## Workflow (skills `webapp-testing` + `verification-before-completion`)

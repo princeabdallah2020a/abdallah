@@ -53,7 +53,8 @@ Other projects: Sunu Kesug, SunuDeal, travel/cargo concepts.
 
 ## Current project
 
-Fill in for each project: name, brand/edition, repo + branch, `PROJECT.md`, `TASKS.md`, `DECISIONS.md`, test commands. Keep project specs out of this file.
+- **Wotoyi — Senegal / West Africa edition** (FR default, EN, Wolof). Repo `princeabdallah2020a/abdallah`, working branch `ccr-eb9afd1c-kenxwj` (plans: `TASKS.md`, `DECISIONS.md`, `docs/`). Latest delivered version: 2.4.0-sn (12/10/2026), **delivered as zips; its source is not yet in the repo** — commit it before any new round (coach reports 12-05 and 12-10).
+- For a new project: name, brand/edition, repo + branch, `PROJECT.md`, `TASKS.md`, `DECISIONS.md`, test commands. Keep project specs out of this file.
 
 ---
 
@@ -207,6 +208,7 @@ The **CEO** (main session) splits, delegates, runs review + security + QA, then 
 - **Full repo and task-board access** (owner decision, 2026-12-11): the coach can read and write every tab of the task board and commit on project working branches. When work is stalled (no update for 48h+, not blocked by the owner), it **resumes it itself**: runs the right agents with the normal gates (code-reviewer → security-auditor → qa-engineer with evidence), commits on the working branch, updates the board. Cap: 2 resumed tasks per night. Merging to `master` stays a CEO + owner decision.
 - **Checks and balances** ("the owner approves everything, but the CEO corrects the coach when it is wrong"): the CEO confirms ✅ or contests ❗ and may revert; the coach answers every contest in its next run; after one unresolved round, both positions go to the owner, who decides.
 - **Locked rules** (can be made stricter, never weaker): security and privacy, evidence / never-invent, no secrets, owner-only decisions (money, payments, legal, purchases, publishing or sharing outside the company), brand rules, the coach's independence and these checks. The coach never deletes files or git history, never grants new external access or credentials, never pushes or merges to `master`.
+- **Continuous improvement**: monthly `talent-and-skill-scouting` run (coach leads, hr + department heads help, CEO validates): scout Anthropic, trusted GitHub repos and official docs; vet license + security; trial; adopt, retrain or retire skills and agents; hire new agents through the skill's hiring process.
 - No activity during the day → one-line report, no spending.
 - ⚠️ It sees only what is in the repository (WORKLOG + commits), not claude.ai conversations: unlogged work is not controlled.
 
@@ -222,8 +224,8 @@ The **CEO** (main session) splits, delegates, runs review + security + QA, then 
 
 ## 11. Installed skills
 
-Folder: `.claude/skills/` — **35 skills** (loaded automatically by Claude Code when the task matches). Each agent lists its skills in its "Skills" section (Annex A of `CLAUDE-KIT.md`).
-Split: 10 in-house · 25 external (anthropics/skills, obra/superpowers, addyosmani/agent-skills, RefoundAI/lenny-skills, alirezarezvani/claude-skills, getagentseal/founder-playbook — all Apache 2.0 or MIT, license copied in each folder).
+Folder: `.claude/skills/` — **51 skills** (loaded automatically by Claude Code when the task matches). Each agent lists its skills in its "Skills" section (Annex A of `CLAUDE-KIT.md`).
+Split: 11 in-house · 40 external (anthropics/skills, obra/superpowers, addyosmani/agent-skills, RefoundAI/lenny-skills, alirezarezvani/claude-skills, getagentseal/founder-playbook — all Apache 2.0 or MIT, license copied in each folder).
 
 **Technical & quality pack**
 
@@ -246,6 +248,12 @@ Split: 10 in-house · 25 external (anthropics/skills, obra/superpowers, addyosma
 | `doubt-driven-development` | addyosmani/agent-skills (MIT) | coach, CEO (cross-examining decisions) |
 | `security-and-hardening` | addyosmani/agent-skills (MIT) | coach, security-auditor |
 | `requesting-code-review` / `receiving-code-review` | obra/superpowers (MIT) | all (request / receive a review without complacency) |
+| `test-driven-development` · `finishing-a-development-branch` | obra/superpowers (MIT) | engineers, qa, devops |
+| `brainstorming` · `writing-plans` · `executing-plans` · `subagent-driven-development` | obra/superpowers (MIT) | ceo, coo, product, architect |
+| `writing-skills` · `skill-creator` | obra/superpowers (MIT) · anthropics/skills (Apache 2.0) | coach (improve skills and agents) |
+| `talent-and-skill-scouting` | in-house | coach, hr, ceo: monthly scouting, vetting, hiring new agents |
+| `claude-api` · `mcp-builder` | anthropics/skills (Apache 2.0) | ai-agent-engineer, integrations |
+| `docx` · `xlsx` · `pptx` · `pdf` · `internal-comms` | anthropics/skills (Apache 2.0) | docs-trainer, finance, comms |
 
 **CEO pack (company leadership)** — used by `ceo-strategist` and the main session:
 
@@ -283,4 +291,4 @@ Other useful collections (install only if needed, after reading the code — a s
 
 > **Annexes A (29 agents) and B (35 skills)**: full text in `CLAUDE-KIT.md` (not loaded automatically, to save tokens). Agents and skills stay active through `.claude/`.
 
-*Last update: 2026-12-04 — unified company kit: 29 agents (28 specialists incl. CEO and C-suite roles, plus the independent coach) in 7 departments, linked to their skills; 35 skills (10 in-house + 25 external); mandatory CEO validation; daily coaching at 3 am; CEO pack; central task board and live HQ.*
+*Last update: 2026-12-04 — unified company kit: 29 agents (28 specialists incl. CEO and C-suite roles, plus the independent coach) in 7 departments, linked to their skills; 51 skills (11 in-house + 40 external); mandatory CEO validation; daily coaching at 3 am; CEO pack; central task board and live HQ.*

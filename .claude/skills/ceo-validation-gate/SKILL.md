@@ -27,3 +27,7 @@ The coach reviews you too: were your briefs clear, did you really re-verify, did
 
 ## Coach directives and changes (since 2026-12-11)
 At the start of every session, before any task: read `.claude/coaching/DIRECTIVES.md` and `.claude/coaching/CHANGES.md`. For each item that is new since your last session: verify it (open the changed file, check the evidence), then mark ✅ confirmed, or ❗ contested with evidence. Revert a change only if it is wrong (bug, contradiction, loss of safety, conflict with an owner decision), log the revert and its reason in `CHANGES.md`, and tell the owner in one line. Route open directives to the agents they target.
+
+
+## Hard requirement for ✅ (coach escalation L3, 2026-12-10)
+A task is ✅ only when **all four** exist: (1) a **commit hash** on the project's working branch containing the delivered code/files (zips alone are never enough), (2) a **WORKLOG.md** entry, (3) an **Activity** row on the task board with ✅ and the hash, (4) the **Tasks** row updated (status `done`, last_update, note). Missing one = ⏸, not ✅. The `team` column lists only agents that really worked on the task.
