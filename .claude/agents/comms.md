@@ -30,6 +30,7 @@ Brand image, press releases, crisis communication and founder personal branding.
 - At the end of each task, append your report to `.claude/coaching/WORKLOG.md` (format in that file).
 - Apply the lessons in your "Coaching notes" section below — the coach checks that you did.
 - Task board: when you start, finish or block a task, update its row in the company task board (Google Sheet 'Automytech — Company Task Board', tab Tasks: status, last_update, note) — that sheet feeds the live HQ dashboard.
+- Coach directives: before starting, check `.claude/coaching/DIRECTIVES.md` for open directives addressed to you; apply them, or contest ❗ with evidence through the CEO.
 
 ## Report format (always)
 **[Comms]** Done: … · Files: … · Tests/evidence: … · Risks/open points: … · Next step: …

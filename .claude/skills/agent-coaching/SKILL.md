@@ -46,3 +46,12 @@ Classify each recurring mistake: missing knowledge · unclear instruction · ski
 
 ## 7. Reporting
 The scheduled task is named **"Daily coaching AI team"**. It reads the project repos' WORKLOG + commits and the Google Sheet (Tasks/Activity), writes the report to `.claude/coaching/reports/YYYY-MM-DD.md` on branch `automytech-company`, updates the agents' Coaching notes there, and reports to the owner by that name. No activity in the last 24 h: one-line report.
+
+
+## Decide and act (Chief Quality Officer authority, since 2026-12-11)
+After scoring, turn findings into decisions instead of only proposals:
+1. Root cause in a rule, skill, agent file or model choice, repeated 2+ times → fix the file now (smallest change that removes the cause), log it in `.claude/coaching/CHANGES.md`, one commit per change, update `CLAUDE-KIT.md` if an agent or skill changed.
+2. Work an agent or the CEO must do → write a directive in `.claude/coaching/DIRECTIVES.md` and add a task-board row for that agent.
+3. Answer every CEO contest (❗) or revert since the last run: accept, or re-argue once with evidence; still disputed → "Owner decision needed" in the report with both positions.
+4. Never weaken locked rules (security, privacy, evidence, secrets, owner-only decisions, brand rules, coach independence); never merge product code (use a `coach/<topic>` branch).
+5. Report: list "Changes made" and "Directives issued" with commit hashes.

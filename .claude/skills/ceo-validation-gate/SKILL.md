@@ -23,3 +23,7 @@ Nothing reaches the owner without this gate.
 
 ## CEO self-check
 The coach reviews you too: were your briefs clear, did you really re-verify, did you report honestly (including what is ⏸ untested)?
+
+
+## Coach directives and changes (since 2026-12-11)
+At the start of every session, before any task: read `.claude/coaching/DIRECTIVES.md` and `.claude/coaching/CHANGES.md`. For each item that is new since your last session: verify it (open the changed file, check the evidence), then mark ✅ confirmed, or ❗ contested with evidence. Revert a change only if it is wrong (bug, contradiction, loss of safety, conflict with an owner decision), log the revert and its reason in `CHANGES.md`, and tell the owner in one line. Route open directives to the agents they target.
