@@ -213,11 +213,12 @@ The **CEO** (main session) splits, delegates, runs review + security + QA, then 
 - ⚠️ It sees only what is in the repository (WORKLOG + commits), not claude.ai conversations: unlogged work is not controlled.
 
 ### Central task board & live HQ
-- **Single source of truth**: Google Sheet **"Automytech — Company Task Board"** (https://docs.google.com/spreadsheets/d/12i8nI3iTG5-kXJzjU8RoMuc7Bf-EeNRPPl_zXGgX0Qw/edit), tabs **Tasks**, **Team**, **Activity**.
+- **Single source of truth**: Google Sheet **"Automytech — Company Task Board"** (https://docs.google.com/spreadsheets/d/12i8nI3iTG5-kXJzjU8RoMuc7Bf-EeNRPPl_zXGgX0Qw/edit), tabs **Updates**, **Tasks**, **Team** (with each agent's skills), **Activity**.
 - Tasks columns: id, title, agent, status, project, phase, waits_on_you, deps, criteria, team, model, last_update, note. `status` is one of: todo · in_progress · owner (waits on the owner) · sent_back · done (CEO-validated) · dropped. `agent` is the agent file name (e.g. `wp-plugin-engineer`) or `owner`.
 - New task = new row (project = AUTOBUZY, Wotoyi, CTU Prime, Automytech…). Finished task = also one row in **Activity** (id, at, agent, project, title, summary, validation).
 - **Every agent** updates its task row (status, last_update, note) when it starts, finishes or blocks a task. The `Team` tab mirrors `team.csv`.
-- The **HQ dashboard** (https://claude.ai/artifact/B6PPeSonHda6FsnbY1jH9u) reads the sheet live.
+- **Updates tab = the owner's news feed** (id, date, from, type `update`/`decision`/`alert`, title, details, status `open`/`done`). The CEO posts one row at the end of every work session; the coach posts its nightly summary and any alert; owner-only decisions are `decision` + `open` until answered. Shown at the top of the HQ ("Needs your decision" / "Latest updates").
+- The **HQ dashboard** (https://claude.ai/artifact/B6PPeSonHda6FsnbY1jH9u) reads the sheet live. When an agent is hired or retired, or its skills change, update the Team tab (skills column) the same day.
 - Repo `TASKS.md` files per project stay as **detailed plans**; the sheet is the cross-project status view.
 
 ---
