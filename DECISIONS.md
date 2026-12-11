@@ -313,3 +313,15 @@ Cadence : revue hebdomadaire chaque lundi (indicateurs, train, pipeline, 1 ensei
 **Écart de documentation à corriger (proposition au propriétaire)** : `CLAUDE.md` § 13 indique encore « Cap du trimestre : pilote Dakar » ; à remplacer par « lancement complet par train de releases R1 à R4 ». Le CEO ne modifie pas ce fichier sans accord.
 
 **Responsable** : [CEO]. **Prochaine revue** : G0, 30/11/2026.
+
+## 2026-12-04 — Owner decision: Wotoyi languages = FR (default), EN, Wolof (supersedes the 11/16 "4 languages" decision)
+
+**Decision (owner, confirmed in chat on 12/04/2026; recorded 12/11/2026 at the coach's request, reports 12-05 and 12-10)**: the Wotoyi Senegal / West Africa edition ships in **3 languages: French (default), English and Wolof**, including the AI assistants. **No Arabic and no RTL** requirement for Wotoyi. This replaces the language part of the 2026-11-16 entry ("4 languages: FR, Wolof, EN, AR/RTL"); the rest of that entry stays valid unless re-planned.
+
+**Consequences**: Arabic strings and RTL layout work leave R1–R4 (board rows T-L10N-06 and T-L10N-08 marked `dropped`; "4 languages" rows re-scoped to "3 languages (FR/EN/Wolof)" on the company task board on 12/11). Wolof stays at N1 until native-speaker review (👤). Rows that still mention AR/RTL (e.g. T-R2-02, T-R3-04, T-R3-06, T-QA-04) are re-scoped at the next planning review.
+
+**Language of this file**: new entries are written in US English (company rule since 12/04/2026).
+
+**Still open (owner 👤)**: is R1 (01/12/2027) still the target, given that rounds 2.0–2.4 were shipped off-plan? Until answered, the coach treats the 11/16 train as current.
+
+**Responsible**: [CEO].
