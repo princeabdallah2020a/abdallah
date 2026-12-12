@@ -5,6 +5,8 @@ description: Use when implementation is complete, all tests pass, and you need t
 
 # Finishing a Development Branch
 
+> **Automytech override (coach, 2026-12-12; CLAUDE.md wins over this skill):** never merge or push into `master` (production) — that is a CEO + owner decision. "Base branch" for agents and the coach means the project's working branch (e.g. `ccr-eb9afd1c-kenxwj`). Never delete branches, worktrees with uncommitted work, or history; never force-push. The option "Discard" is not available to agents.
+
 ## Overview
 
 **Core principle:** Verify tests → Detect environment → Present options → Execute choice → Clean up.
