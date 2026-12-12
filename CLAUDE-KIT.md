@@ -1376,7 +1376,7 @@ Each skill = folder `.claude/skills/<name>/SKILL.md` (full text there). Origin: 
 | `docx` | anthropics/skills (Apache 2.0) | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). |
 | `doubt-driven-development` | addyosmani/agent-skills (MIT) | Subjects every non-trivial decision to a fresh-context adversarial review before it stands. |
 | `executing-plans` | obra/superpowers (MIT) | Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available |
-| `finishing-a-development-branch` | obra/superpowers (MIT) | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work |
+| `finishing-a-development-branch` | obra/superpowers (MIT) | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work. Automytech override: no merge to `master`, no branch deletion (coach 2026-12-12) |
 | `first-b2b-customers` | RefoundAI/lenny-skills (MIT) | Help users navigate the manual, unscalable journey of finding and closing their first B2B customers. |
 | `founder-sales` | RefoundAI/lenny-skills (MIT) | Help users master the transition from product development to active selling by leveraging their unique status as founders to bridge the trust gap and define a scalable sales motion. |
 | `frontend-design` | anthropics/skills (Apache 2.0) | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. |
