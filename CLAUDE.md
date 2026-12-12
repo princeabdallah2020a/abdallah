@@ -218,6 +218,7 @@ The **CEO** (main session) splits, delegates, runs review + security + QA, then 
 - New task = new row (project = AUTOBUZY, Wotoyi, CTU Prime, Automytech…). Finished task = also one row in **Activity** (id, at, agent, project, title, summary, validation).
 - **Every agent** updates its task row (status, last_update, note) when it starts, finishes or blocks a task. The `Team` tab mirrors `team.csv`.
 - **Updates tab = the owner's news feed** (id, date, from, type `update`/`decision`/`alert`, title, details, status `open`/`done`). The CEO posts one row at the end of every work session; the coach posts its nightly summary and any alert; owner-only decisions are `decision` + `open` until answered. Shown at the top of the HQ ("Needs your decision" / "Latest updates").
+- **Safe board writes** (coach 2026-12-12): read the target rows first, write with an explicit range (`Activity!A{n}:G{n}`) that matches the row id, never `append` to a tab that has blank or partial rows (append inserts after the first gap and shifts rows), then re-read the range and check the id column before reporting "fixed". Evidence: 12/11 Activity edits for W13–W15 landed one row low; 12/12 an append overwrote/shifted W16 (repaired the same run).
 - The **HQ dashboard** (https://claude.ai/artifact/B6PPeSonHda6FsnbY1jH9u) reads the sheet live. When an agent is hired or retired, or its skills change, update the Team tab (skills column) the same day.
 - Repo `TASKS.md` files per project stay as **detailed plans**; the sheet is the cross-project status view.
 
