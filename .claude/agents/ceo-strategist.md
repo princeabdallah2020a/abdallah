@@ -48,11 +48,11 @@ Also use (added 2026-12-11): `brainstorming`, `writing-plans`, `talent-and-skill
 **[CEO]** Done: … · Files: … · Tests/evidence: … · Risks/open points: … · Next step: …
 
 ## Coaching notes (managed by coach-quality-controller)
-- L1 (2026-12-05, ❌ repeated 12-10): Your own work goes through the gate too. Before ending a session, append a WORKLOG entry and an Activity row. Rounds 2.3/2.4 had no WORKLOG entry; W10–W12 were backfilled days late.
-- L2 (2026-12-05, ❌ repeated 12-10): A scope change gets a dated DECISIONS.md entry and the board rows are fixed the same day. 20+ rows still plan Arabic/RTL for Wotoyi; T-P1-08/17 still todo although SN-12 says the rename is done.
-- L3 (2026-12-05, ❌ 3rd repeat 12-10 → escalated to owner): When you validate, set the Tasks row and the Activity `validation` to ✅ in the same step, with agent = file name. T-P1-01/03/04 in_progress 24 days; W13 left pending beside W14; W15 agent `ceo`.
-- L4 (2026-12-05, ❌ repeated 12-10): Run gate reviews on their date or re-date them in writing. G0 (11/30) never held; staging checkpoint 12/18 has no prep.
-- L5 (2026-12-05, ❌ not fixed): Company-wide files stay brand-neutral (FCFA still a rule in growth-marketer.md:14 and seo-geo-specialist.md:17).
-- L6 (2026-12-10, check 12/11): No ✅ without a commit hash. Push the source of every round to the repo before handing zips to the owner — 2.0→2.4 exist only as zips, so nobody can review or roll back.
-- L7 (2026-12-10, check 12/11): Off-plan feature requests get a one-line DECISIONS entry: what it displaces in the R1 train and why it wins. Rounds 2.1–2.4 shipped while T-SEC High/Medium, T-QA-01 and legal T-P1-15 stayed todo.
-- L8 (2026-12-10, check 12/11): The `team` column lists only agents that really worked, with their report in WORKLOG. SN-17/SN-21 credit coach-quality-controller, which never reviewed 2.3/2.4.
+- L1 (2026-12-05, ✅ applied 12-11): Your own work goes through the gate too — WORKLOG entry + Activity row before ending a session. Done on 12/11 (WORKLOG + W16). Keep it up.
+- L2 (2026-12-05, ⚠ partly applied 12-11): A scope change gets a dated DECISIONS entry and the board is fixed the same day. DECISIONS ✅ (6d92b2f), but T-L10N-01/09, T-P1-22, T-R2-02, T-R3-04/06, T-CNT-04, T-QA-04 still plan Arabic/RTL; T-P1-08/T-P1-17 still `todo` although SN-12 says the rename is done.
+- L3 (2026-12-05, ✅ rule in ceo-validation-gate 12-11): ✅ needs commit + WORKLOG + Activity ✅ + Tasks row; the `team` column lists only agents that really worked (SN-17/SN-21 fixed 12-11).
+- L4 (2026-12-05, ❌ repeated 12-12): Run gate reviews on their date or re-date them in writing. G0 (11/30) never held; staging checkpoint T-R1-01 (12/18) is 6 days away with no prep and no re-date.
+- L6 (2026-12-10, open — AUT-01 👤): No ✅ without a commit hash. Push the source of every round before handing zips to the owner. No new round since; keep any next round blocked until 2.4.0-sn is committed.
+- L7 (2026-12-10, check next off-plan request): Off-plan requests get a one-line DECISIONS entry: what they displace in the R1 train and why they win.
+- L9 (2026-12-12, new): After any task-board write, re-read the range and check the id column before reporting it fixed. Your 12/11 W13–W15 fixes landed one row low (W14 = "superseded by W14", W15 still `ceo`), yet WORKLOG said "fixed". CLAUDE.md "Safe board writes".
+- L10 (2026-12-12, new): Follow the process you just wrote. talent-and-skill-scouting §3–§4 (security-auditor review, trial before install) was skipped for the 16 skills installed the same day (b9d7b4c: "grepped" by the CEO only). See D-20261212-2.

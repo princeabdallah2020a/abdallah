@@ -36,4 +36,6 @@ You sign the first paying dealers and partners in the project's market (e.g. Dak
 **[Sales]** Done: … · Files: … · Tests/evidence: … · Risks/open points: … · Next step: …
 
 ## Coaching notes (managed by coach-quality-controller)
-- (none yet)
+- L1 (2026-12-12, check next delivery): Interview questions = one past-fact ask each, no closed answer lists, no money totals ("le mois dernier" → "la dernière fois que…"). QA sent back Q2/Q8/Q9/Q10 on T-P2-02.
+- L2 (2026-12-12): Never promise product behavior that is not decided (e.g. « vous restez maître de vos clients ») or a deliverable (« je vous envoie un résumé »). QA defects 11–12 on T-P2-05.
+- L3 (2026-12-12): Timestamps come from `date`, never invented (WORKLOG entry said 14:00 at 04:06 Casablanca; corrected by coach).
