@@ -1366,17 +1366,17 @@ Each skill = folder `.claude/skills/<name>/SKILL.md` (full text there). Origin: 
 |---|---|---|
 | `100m-offers` | getagentseal/founder-playbook (MIT) | Designs irresistible Grand Slam Offers using Alex Hormozi's value equation, obstacle-solution mapping, value-cost trim/stack, and offer-naming patterns. |
 | `agent-coaching` | in-house | Use when reviewing the performance of AI agents (including the CEO) over a period, scoring their work, finding root causes of recurring mistakes, and writing lessons that make them better the next day. |
-| `brainstorming` | obra/superpowers (MIT) | You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation). |
+| `brainstorming` | obra/superpowers (MIT) | You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation). Company guardrail added 2026-12-15 (SKILL-VETTING-2026-12.md). |
 | `business-case` | in-house | Use when evaluating a business idea, pricing, a new offer or investment, or writing a business proposal or plan. |
 | `ceo-advisor` | alirezarezvani/claude-skills (MIT) | Advice for a CEO or founder on running the company: board and investor trouble, raise or cut, strategy bets, org and culture. |
 | `ceo-operating-system` | in-house | Use for every CEO task at Automytech Virtual Company: running the company day to day across brands (AUTOBUZY, Wotoyi, CTU Prime), setting priorities and KPIs, reading the central task board and HQ, deciding, delegating to the 29 agents (coo orchestrates workstreams), and reporting to the owner. |
 | `ceo-validation-gate` | in-house | Use when the CEO receives a finished task from any agent, before anything is delivered to the owner: verify, validate or send back for correction with precise fixes. |
-| `claude-api` | anthropics/skills (Apache 2.0) | /- |
+| `claude-api` | anthropics/skills (Apache 2.0) | /- Company guardrail added 2026-12-15 (SKILL-VETTING-2026-12.md). |
 | `code-review-and-quality` | addyosmani/agent-skills (MIT) | Conducts multi-axis code review. |
-| `docx` | anthropics/skills (Apache 2.0) | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). |
+| `docx` | anthropics/skills (Apache 2.0) | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Company guardrail added 2026-12-15 (SKILL-VETTING-2026-12.md). |
 | `doubt-driven-development` | addyosmani/agent-skills (MIT) | Subjects every non-trivial decision to a fresh-context adversarial review before it stands. |
 | `executing-plans` | obra/superpowers (MIT) | Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available |
-| `finishing-a-development-branch` | obra/superpowers (MIT) | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work. Automytech override: no merge to `master`, no branch deletion (coach 2026-12-12) |
+| `finishing-a-development-branch` | obra/superpowers (MIT) | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work. Automytech override: no merge to `master`, no branch deletion (coach 2026-12-12) Company guardrail added 2026-12-15 (SKILL-VETTING-2026-12.md). |
 | `first-b2b-customers` | RefoundAI/lenny-skills (MIT) | Help users navigate the manual, unscalable journey of finding and closing their first B2B customers. |
 | `founder-sales` | RefoundAI/lenny-skills (MIT) | Help users master the transition from product development to active selling by leveraging their unique status as founders to bridge the trust gap and define a scalable sales motion. |
 | `frontend-design` | anthropics/skills (Apache 2.0) | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. |
@@ -1385,14 +1385,14 @@ Each skill = folder `.claude/skills/<name>/SKILL.md` (full text there). Origin: 
 | `international-expansion` | RefoundAI/lenny-skills (MIT) | Help users navigate the complexities of launching in new countries by identifying high potential markets and adapting products to local cultural and economic contexts. |
 | `marketplace-fundamentals` | RefoundAI/lenny-skills (MIT) | Help users understand the core mechanics of marketplace businesses, from solving the cold start problem to maintaining quality and preventing platform leakage at scale. |
 | `marketplace-liquidity-take-rates` | RefoundAI/lenny-skills (MIT) | Help users define precise liquidity metrics, set competitive take rates based on value delivery, and manage the delicate balance between supply-side health and platform profitability. |
-| `mcp-builder` | anthropics/skills (Apache 2.0) | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. |
+| `mcp-builder` | anthropics/skills (Apache 2.0) | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Company guardrail added 2026-12-15 (SKILL-VETTING-2026-12.md). |
 | `measuring-pmf` | RefoundAI/lenny-skills (MIT) | Help users objectively assess where their product stands on the PMF spectrum by triangulating qualitative feedback, quantitative retention benchmarks, and organic growth signals. |
 | `mom-test` | getagentseal/founder-playbook (MIT) | Validates business ideas through customer conversations using Rob Fitzpatrick's Mom Test framework. |
 | `multilingual-wolof-arabic` | in-house | Use when writing or reviewing UI strings, translations, content or AI replies. |
 | `north-star-metrics` | RefoundAI/lenny-skills (MIT) | Help users define, validate, and operationalize a North Star Metric that bridges the gap between customer value and business success while driving team alignment. |
 | `pdf` | anthropics/skills (Apache 2.0) | Use this skill whenever the user wants to do anything with PDF files. |
 | `positioning` | RefoundAI/lenny-skills (MIT) | Help users define the strategic context for their product by identifying the right competitive alternatives, unique value drivers, and target segments to win a market category. |
-| `pptx` | anthropics/skills (Apache 2.0) | Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. |
+| `pptx` | anthropics/skills (Apache 2.0) | Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. Company guardrail added 2026-12-15 (SKILL-VETTING-2026-12.md). |
 | `pricing-strategy` | RefoundAI/lenny-skills (MIT) | Help users validate willingness-to-pay, select the right value metrics, and continuously optimize pricing and packaging to drive growth. |
 | `receiving-code-review` | obra/superpowers (MIT) | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation |
 | `release-packaging` | in-house | Use when preparing a delivery: version bump, changelog, building installable plugin/theme zips, and writing the upload/deployment steps. |
@@ -1400,7 +1400,7 @@ Each skill = folder `.claude/skills/<name>/SKILL.md` (full text there). Origin: 
 | `scenario-war-room` | alirezarezvani/claude-skills (MIT) | Use for compound what-if questions ('what if X and Y both happen?') with major downside across functions. |
 | `security-and-hardening` | addyosmani/agent-skills (MIT) | Hardens code against vulnerabilities. |
 | `seo-geo-audit` | in-house | Use when auditing or implementing SEO, local SEO, structured data, or GEO (visibility in AI answer engines) for a site or page. |
-| `skill-creator` | anthropics/skills (Apache 2.0) | Create new skills, modify and improve existing skills, and measure skill performance. |
+| `skill-creator` | anthropics/skills (Apache 2.0) | Create new skills, modify and improve existing skills, and measure skill performance. Company guardrail added 2026-12-15 (SKILL-VETTING-2026-12.md). |
 | `stress-test` | alirezarezvani/claude-skills (MIT) | Stress-test a plan built on untested assumptions. |
 | `subagent-driven-development` | obra/superpowers (MIT) | Use when executing implementation plans with independent tasks in the current session |
 | `supply-demand-balance` | RefoundAI/lenny-skills (MIT) | Help users identify whether supply or demand is their primary growth bottleneck and apply tactical levers to achieve marketplace liquidity and long-term health. |
@@ -1414,4 +1414,4 @@ Each skill = folder `.claude/skills/<name>/SKILL.md` (full text there). Origin: 
 | `wp-secure-development` | in-house | Use when writing or changing WordPress PHP (plugins, REST routes, AJAX, forms, custom tables, cron, uploads) to apply the mandatory security and quality checklist. |
 | `writing-plans` | obra/superpowers (MIT) | Use when you have a spec or requirements for a multi-step task, before touching code |
 | `writing-skills` | obra/superpowers (MIT) | Use when creating new skills, editing existing skills, or verifying skills work before deployment |
-| `xlsx` | anthropics/skills (Apache 2.0) | Use this skill any time a spreadsheet file is the primary input or output. |
+| `xlsx` | anthropics/skills (Apache 2.0) | Use this skill any time a spreadsheet file is the primary input or output. Company guardrail added 2026-12-15 (SKILL-VETTING-2026-12.md). |
