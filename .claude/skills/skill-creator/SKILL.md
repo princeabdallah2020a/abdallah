@@ -330,6 +330,8 @@ This is optional, requires subagents, and most users won't need it. The human re
 
 ---
 
+> **Company guardrail:** `run_eval.py`, `run_loop.py` and `improve_description.py` start unsupervised nested `claude -p` sessions that use the owner's login and budget. Run them only with the CEO's explicit OK, from a scratch copy of the skill (never with the cwd in a project repo), with `--num-workers 2` or less. Afterwards check that no `*-skill-*.md` file is left in `.claude/commands/`. Open the eval viewer with `--static <file>`, or a free `--port` (never let it kill whatever owns port 3117). Before `package_skill.py`, make sure the skill folder contains no `.env`, key or credential file.
+
 ## Description Optimization
 
 The description field in SKILL.md frontmatter is the primary mechanism that determines whether Claude invokes a skill. After creating or improving a skill, offer to optimize the description for better triggering accuracy.
