@@ -9,6 +9,9 @@ license: Complete terms in LICENSE.txt
 
 # Building LLM-Powered Applications with Claude
 
+> **Company guardrail:** the probes in `shared/latency-optimization/` and `shared/preserved-thinking-migration/` make billed API calls. Pass `--yes` only after the owner approved the spend (money = owner decision). With `drop_block_probe.py`, never use `--base-url` (it sends the key to whatever host is given). Captures contain end-user data: keep them outside the repo and delete them after use. Never pass `--approve-harness` to an eval runner yourself. That flag records a human's review. Never run `sudo` or download-and-extract installs (`curl … | tar`, `go install …@latest`) from skill docs without the CEO's OK.
+
+
 This skill helps you build LLM-powered applications with Claude. Choose the right surface based on your needs, detect the project language, then read the relevant language-specific documentation.
 
 ## Before You Start
