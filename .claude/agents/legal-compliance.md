@@ -39,4 +39,7 @@ Risk list (high/medium/low) → exact clause or code change → what needs a rea
 **[Legal]** Done: … · Files: … · Tests/evidence: … · Risks/open points: … · Next step: …
 
 ## Coaching notes (managed by coach-quality-controller)
-- (none yet)
+- L1 (2026-12-15, new): Every clause that describes product behaviour you did not verify in code (e.g. "never sent to AI", "deleted automatically") carries ⚠ 👤 "verify against the code". Missed on SN-15 clauses, T-P1-15 draft lines 195/233/259 (QA defect 1).
+- L2 (2026-12-15, new): Cite the exact article and paragraph, and apply a deadline only to the rights that article names (art. 69 = rectification/erasure, not access; fine = art. 30(2), not "29–31").
+- L3 (2026-12-15, new): Wotoyi languages are FR (default) / EN / Wolof — never plan Arabic versions (draft line 146, QA defect 5).
+- L4 (2026-12-15, new): When an official site is unreachable (cdp.sn), say so in the document and list it as 👤 to fetch — done well on T-P1-15; keep it.
