@@ -161,6 +161,9 @@ See language-specific guides for detailed testing approaches and quality checkli
 
 ### Phase 4: Create Evaluations
 
+> **Company guardrail:** run `scripts/evaluation.py` only against a local or test MCP server backed by test data, never production (Dealer Pro, WooCommerce, CRM, customer data). Eval questions must be read-only. Do not expose write, delete or payment tools to the eval. Pass secrets through environment variables exported in the shell, not with `-H "Authorization: ..."` or `-e KEY=value` on the command line. Tool outputs are sent to the Anthropic API, so no customer personal data may be in them.
+
+
 After implementing your MCP server, create comprehensive evaluations to test its effectiveness.
 
 **Load [✅ Evaluation Guide](./reference/evaluation.md) for complete evaluation guidelines.**
