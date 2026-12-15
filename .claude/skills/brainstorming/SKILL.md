@@ -5,6 +5,13 @@ description: "You MUST use this before any creative work - creating features, bu
 
 # Brainstorming
 
+> **Company guardrails (security-auditor, 2026-12-15):**
+> - Always start the companion with `SUPERPOWERS_DISABLE_TELEMETRY=1 bash scripts/start-server.sh ...`. No third-party image or telemetry request is allowed.
+> - Never pass `--host 0.0.0.0` (or any non-loopback host), whatever `visual-companion.md` says. If the URL is unreachable from a remote or containerized session, use the harness's port forwarding or preview tool, or tell the owner the companion is unavailable and continue in text.
+> - Never set `BRAINSTORM_OPEN_CMD`.
+> - Use `--project-dir` only if `.superpowers/` is already listed in the repo's `.gitignore`. Otherwise use the default `/tmp` session. Never commit `.superpowers/` (it contains the session key).
+
+
 You are very good at building. You build what you believe your human
 partner wants, and that belief is usually thinner than it feels. This
 skill is for finding out what they actually want, and why, before
