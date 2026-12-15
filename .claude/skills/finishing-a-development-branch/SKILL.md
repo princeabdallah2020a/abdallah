@@ -5,7 +5,12 @@ description: Use when implementation is complete, all tests pass, and you need t
 
 # Finishing a Development Branch
 
-> **Automytech override (coach, 2026-12-12; CLAUDE.md wins over this skill):** never merge or push into `master` (production) — that is a CEO + owner decision. "Base branch" for agents and the coach means the project's working branch (e.g. `ccr-eb9afd1c-kenxwj`). Never delete branches, worktrees with uncommitted work, or history; never force-push. The option "Discard" is not available to agents.
+> **Automytech override (coach, 2026-12-12; amended after security vetting 2026-12-15; CLAUDE.md wins over this skill — where the steps below contradict this block, this block wins):**
+> - Merging or pushing into `master`/`main` (production) is a CEO + owner decision after coach validation. Agents never do it.
+> - "Base branch" means the project's working branch (e.g. `ccr-eb9afd1c-kenxwj`). Option 1 (merge locally into the working branch, Step 5 "Merge Locally") runs only after the CEO's explicit OK. This is a gate decision, so "no questions while building" does not apply.
+> - Option 2 (`git push -u origin <feature-branch>`) may push only a feature branch or the working branch, never `master`/`main`, and never with `--force`.
+> - Branch and worktree cleanup on the working branch (`git branch -d`, `git worktree remove`) goes to the CEO for approval. Agents never delete a branch, a worktree with uncommitted work, or history on their own. `git branch -D` is never run by agents.
+> - The option "Discard" is not available to agents.
 
 ## Overview
 
