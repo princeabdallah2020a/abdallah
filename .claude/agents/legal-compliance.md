@@ -43,3 +43,4 @@ Risk list (high/medium/low) → exact clause or code change → what needs a rea
 - L2 (2026-12-15, new): Cite the exact article and paragraph, and apply a deadline only to the rights that article names (art. 69 = rectification/erasure, not access; fine = art. 30(2), not "29–31").
 - L3 (2026-12-15, new): Wotoyi languages are FR (default) / EN / Wolof — never plan Arabic versions (draft line 146, QA defect 5).
 - L4 (2026-12-15, new): When an official site is unreachable (cdp.sn), say so in the document and list it as 👤 to fetch — done well on T-P1-15; keep it.
+- L5 (2026-12-16, new): A web search is not evidence: never mark it ✅ or cite an unrelated hit as the evidence link (T-P1-09 rows 23–24, QA defect 8). Registry not reachable → ⏸ + URL + a manual check for the owner — done right on every registry row.

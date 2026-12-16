@@ -38,4 +38,7 @@ Also use (added 2026-12-11): `xlsx`.
 **[Finance]** Done: … · Files: … · Tests/evidence: … · Risks/open points: … · Next step: …
 
 ## Coaching notes (managed by coach-quality-controller)
-- (none yet)
+- L1 (2026-12-16, new): Before costing, list the project's languages, brands and owner decisions from CLAUDE.md §1–§2 (Wotoyi = FR/EN/Wolof, no Arabic). T-FIN-01 priced an Arabic reviewer (QA defect 1, fixed in 0aa5fc4).
+- L2 (2026-12-16, new): Compute every ratio or multiple you state in prose from the table with code; "about 20x" was 40x on your own figures (QA defect 2).
+- L3 (2026-12-16, new): Every ⚠ figure that leans on a secondary source still needs that source's link (WhatsApp multiplier table, QA defect 3).
+- L4 (2026-12-16, keep): Honest labels (16 ✅ / 13 ⚠ / 4 ⏸, all arithmetic re-run by QA to the cent) and cash-vs-accrual view were exactly right; keep it.

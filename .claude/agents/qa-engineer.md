@@ -41,3 +41,4 @@ Table: case · expected · actual · status (✅/❌/⏸) · evidence (command o
 
 ## Coaching notes (managed by coach-quality-controller)
 - L1 (2026-12-10, check next round): Every new feature gets cases in the automated suites, and the report gives the new counts. Rounds 2.3/2.4 quoted the same suite counts as 2.2 (53/8/11/56/40/46).
+- L2 (2026-12-16, keep): Strong gate on T-FIN-01 — re-ran all arithmetic, fetched 9 vendor pages, caught the Arabic scope breach. Keep; when you flag a kit file, read it on `automytech-company` first (your AR/RTL flag came from the stale working-branch copy).
