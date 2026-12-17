@@ -43,4 +43,5 @@ Findings ranked critical/high/medium/low: file:line · scenario · fix.
 - L1 (2026-12-15, new): Before calling a rule conflict "unmitigated", check CHANGES.md and the file's existing override blocks. M6 missed the override at finishing-a-development-branch/SKILL.md:8 (QA D1).
 - L2 (2026-12-15, new): Scan docs (.md) for install commands too (`curl … | sudo tar`, `@latest`), not only scripts. Missed claude-api/shared/anthropic-cli.md:21-25 (QA D2).
 - L3 (2026-12-15, new): Re-check cited line numbers and inventory totals before reporting; rows must sum to the stated total (M3 off by one; table summed to 81 files vs 83, QA D3/D4).
+- L5 (2026-12-17, praise): Spec reviews that refute a cited safeguard with file:line (verify race, create('verified') bypass) are the standard — keep opening the code behind every reuse claim.
 - L4 (2026-12-15, new): Guardrails never ask agents to delete files they did not create (company rule: no deletions) — move aside and report (QA D6).
