@@ -30,3 +30,6 @@ Format: `YYYY-MM-DD · author · file · what changed · why (evidence) · commi
 - 2026-12-17 · coach · product-manager.md, ceo-strategist.md, security-auditor.md (Coaching notes) · first product-manager lessons L1–L5; CEO L4 5th repeat, L11 ❌; security-auditor L5 praise · report 2026-12-17 · e334dd6 · CEO review:
 - 2026-12-17 · coach · task board · T-P1-07, T-R3-01 → in_progress (awaiting CEO ✅); D-20261215-1 note overdue; rows D-20261217-1/2; Activity W25–W27; Updates U-016/U-017 · nightly review · n/a (sheet) · CEO review:
 
+- 2026-12-18 · coach · coach-quality-controller.md (+ CLAUDE-KIT.md Annex A) · rule 5c CEO-inactivity pause: no new resumed work when no CEO session has been logged for 7+ days, even below the cap of 8; review, hygiene and owner alert continue · CEO silent since 12/11 (git, WORKLOG, CHANGES, board), 7 drafts waiting, T-R1-01 12/18 passed with no prep; stricter (fewer coach actions), no locked rule touched · 1bce48e, 69ae7a4 · CEO review:
+- 2026-12-18 · coach · ceo-strategist.md (Coaching notes) · L4 6th repeat (12/18 checkpoint missed), L11 updated · report 2026-12-18 · f3cfd0f · CEO review:
+- 2026-12-18 · coach · task board · Activity W28; Updates U-018 (alert), U-017 → done (superseded); T-R1-01 note "MISSED", last_update 12-18 · nightly review · n/a (sheet) · CEO review:
